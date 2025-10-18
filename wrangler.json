@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "jrilley-homeproj",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "4d188341-991d-4fa1-b945-46ff2b340af8",
+			"database_name": "homeproj-db"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
